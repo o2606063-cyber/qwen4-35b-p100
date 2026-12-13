@@ -1,0 +1,42 @@
+# DSH web profile 的模型片段（示例，路径/地址需按实际修改）
+#
+# 用法：合并进 <profile>/cordis.patch.yml 的 llm-pi-ai 条目。
+# 要点：contextWindow 必须手动写 524288 —— 客户端不会从引擎 /v1/models 自动推断。
+
+- id: llm-pi-ai
+  name: "@deepseek-ai/dsh-llm-pi-ai"
+  config:
+    providers:
+      qwen-p100:
+        api: openai-completions
+        baseURL: http://127.0.0.1:8080/v1
+        streamIdleTimeoutMs: 900000
+        models:
+          - id: qwen4-35b-a3b-heretic-512k
+            name: "Qwen4-35B-A3B Heretic IQ4_XS · 单槽 512K · 无审查"
+            contextWindow: 524288
+            maxTokens: 32768
+            input: [ text, image ]
+            reasoningEfforts:
+              "off": none
+              low: low
+              medium: medium
+              high: high
+              max: xhigh
+            compat:
+              supportsReasoningEffort: true
+              maxTokensField: max_tokens
+
+- id: agent-default-model
+  name: "@deepseek-ai/dsh-agent-default-model"
+  config:
+    provider: qwen-p100
+    model: qwen4-35b-a3b-heretic-512k
+    reasoningEffort: medium
+
+- id: compaction-basic
+  name: "@deepseek-ai/dsh-compaction-basic"
+  config:
+    ratio: 0.95
+    headroomTokens: 0
+    maxTokens: 8192

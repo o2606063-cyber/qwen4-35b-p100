@@ -1,0 +1,21 @@
+[Unit]
+Description=Qwen4-35B-A3B on 2x Tesla P100 (Scream-P100 strata-split-2, 512K)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=user
+WorkingDirectory=/srv/qwen4
+Environment=HOME=/home/user
+# 注意：做实验时先 systemctl stop；Restart=on-failure 会在 15 秒后重新拉起
+ExecStart=/bin/bash /opt/scream-p100/run.sh /srv/qwen4 \
+  --config /srv/qwen4/profile-iq4-512k-exact.json \
+  --host 0.0.0.0 --port 8080
+Restart=on-failure
+RestartSec=15
+TimeoutStartSec=900
+TimeoutStopSec=120
+
+[Install]
+WantedBy=multi-user.target
