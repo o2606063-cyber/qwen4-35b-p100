@@ -140,7 +140,7 @@ cd <Scream-P100>/engine
 - **不发行权重**：所有 GGUF、mmproj、MTP 文件请从各自上游仓库获取（见 [THIRD_PARTY.md](THIRD_PARTY.md)）。
 - **单机测量**：所有性能数字来自这一台机器，换主板/换平台（尤其换成 CPU 直连槽或 PLX 交换卡）结果可能完全不同。
 - **路径已脱敏**：profile 里的 `/home/yu`、内网 IP、密钥类字段都替换成了占位符。
-- 本仓库文档与脚本以 **MIT** 许可发布（见 [LICENSE](LICENSE)）；引用的第三方组件仍是各自的许可证。
+- 本仓库文档与脚本以 **MITNC-1.0** 许可发布（见 [LICENSE](LICENSE)）；引用的第三方组件仍是各自的许可证。
 
 ---
 

@@ -115,7 +115,7 @@ python3 scripts/merge_heretic_mtp.py base.gguf mtp.gguf produced.gguf --verify
 - **No weights are shipped**: fetch every GGUF/mmproj/MTP file from its upstream repository (see [THIRD_PARTY.md](THIRD_PARTY.md)).
 - **Single-machine measurements**: a different board (GPU on CPU lanes, or behind a PLX switch) can behave completely differently.
 - **Sanitized paths**: `/home/yu`, LAN IPs and credentials in the configs are placeholders.
-- Our text and scripts are **MIT** (see [LICENSE](LICENSE)); third-party components keep their own licenses.
+- Our text and scripts are **MITNC-1.0** (see [LICENSE](LICENSE)); third-party components keep their own licenses.
 
 ---
 

@@ -34,5 +34,5 @@
 
 ## 本仓库的许可
 
-- 文档与脚本：**MIT**，Copyright (c) 2026 p100-lab contributors（见 [LICENSE](LICENSE)）。
+- 文档与脚本：**MITNC-1.0**，Copyright (c) 2026 p100-lab contributors（见 [LICENSE](LICENSE)）。
 - 引用的代码片段（例如 GGUF 解析思路）遵循其来源项目的许可证；本仓库不复制第三方源码。
